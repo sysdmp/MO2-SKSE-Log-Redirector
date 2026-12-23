@@ -41,6 +41,23 @@ On Steam, enable `redirect_vr` if a plugin writes to the VR folder.
 Leave unused switches off. **Each mapping covers the entire directory tree**,
 including INIs and saves. This matters if you play multiple editions.
 
+## Checking redirects
+
+Select **SKSE Log Redirector** in the Plugins tab to see the full destination
+path and the routes for your saved settings. Click **OK** and reopen Settings
+to refresh the list. A switch for the edition you are running has no effect.
+
+When MO2 requests mappings for a launch, look for `SKSE Log Redirector` in
+`logs\mo_interface.log`. Each arrow points from the folder requested by the
+writer to the physical folder that receives the output. For example, on GOG:
+
+```text
+SKSE Log Redirector: C:\Users\Example\Documents\My Games\Skyrim Special Edition -> C:\Users\Example\Documents\My Games\Skyrim Special Edition GOG
+```
+
+These lines report the mappings offered to MO2. Check the actual log files
+after launching SKSE to confirm where a particular plugin wrote.
+
 ## How it works
 
 Older CommonLib builds can resolve the wrong game function through an
