@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 .venv/
+/MO2-SKSE-Log-Redirector-v*.zip
