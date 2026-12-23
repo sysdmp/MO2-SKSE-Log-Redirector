@@ -14,7 +14,7 @@ you can skip it.
 ## Installation
 
 1. Close MO2. If upgrading, move the old redirector and any separate GOG or
-   VR workaround scripts outside the plugins folder. Version 0.1.0 combines them.
+   VR workaround scripts outside the plugins folder. Version 0.2.0 combines them.
 2. Copy [SKSELogRedirector.py](plugins/SKSELogRedirector.py) into `<MO2>\plugins\`.
 3. If a stray `Skyrim.INI` folder exists, inspect it and back it up outside
    `My Games` before testing. Keep any files you need. Leave actual INI files alone.
